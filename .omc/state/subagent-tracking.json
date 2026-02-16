@@ -1,0 +1,263 @@
+{
+  "agents": [
+    {
+      "agent_id": "a84d9aa",
+      "agent_type": "oh-my-claudecode:architect",
+      "started_at": "2026-02-16T13:01:59.474Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:03:55.120Z",
+      "duration_ms": 115646
+    },
+    {
+      "agent_id": "a317102",
+      "agent_type": "oh-my-claudecode:critic",
+      "started_at": "2026-02-16T13:01:59.465Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:04:23.329Z",
+      "duration_ms": 143864
+    },
+    {
+      "agent_id": "a6732c8",
+      "agent_type": "oh-my-claudecode:architect",
+      "started_at": "2026-02-16T13:15:44.500Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:17:48.212Z",
+      "duration_ms": 123712
+    },
+    {
+      "agent_id": "ac886e8",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T13:53:14.236Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:54:31.695Z",
+      "duration_ms": 77459
+    },
+    {
+      "agent_id": "a6ab775",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T13:53:25.038Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:53:40.165Z",
+      "duration_ms": 15127
+    },
+    {
+      "agent_id": "ae259db",
+      "agent_type": "frontend-designer",
+      "started_at": "2026-02-16T13:53:34.250Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:03:31.641Z",
+      "duration_ms": 597391
+    },
+    {
+      "agent_id": "a1ab929",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T13:54:31.861Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:58:03.004Z",
+      "duration_ms": 211143
+    },
+    {
+      "agent_id": "a425d78",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T13:55:20.395Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:55:34.059Z",
+      "duration_ms": 13664
+    },
+    {
+      "agent_id": "a8fe720",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T13:56:28.094Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:59:18.139Z",
+      "duration_ms": 170045
+    },
+    {
+      "agent_id": "a09c337",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T13:58:03.157Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:58:31.079Z",
+      "duration_ms": 27922
+    },
+    {
+      "agent_id": "a188029",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T13:58:32.076Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:58:51.231Z",
+      "duration_ms": 19155
+    },
+    {
+      "agent_id": "aae0735",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T13:58:51.417Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:59:04.996Z",
+      "duration_ms": 13579
+    },
+    {
+      "agent_id": "adb1a40",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T13:59:05.162Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:59:14.211Z",
+      "duration_ms": 9049
+    },
+    {
+      "agent_id": "a36105e",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T13:59:14.387Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T13:59:45.764Z",
+      "duration_ms": 31377
+    },
+    {
+      "agent_id": "a9ecc8d",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T13:59:18.327Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:02:04.286Z",
+      "duration_ms": 165959
+    },
+    {
+      "agent_id": "a944efa",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T14:01:51.049Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:02:15.245Z",
+      "duration_ms": 24196
+    },
+    {
+      "agent_id": "a2c5dd2",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:02:04.552Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:02:41.566Z",
+      "duration_ms": 37014
+    },
+    {
+      "agent_id": "a6f8338",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:02:41.737Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:02:51.234Z",
+      "duration_ms": 9497
+    },
+    {
+      "agent_id": "a9e26bd",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:02:51.429Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:02:59.637Z",
+      "duration_ms": 8208
+    },
+    {
+      "agent_id": "a874237",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:02:59.851Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:03:19.404Z",
+      "duration_ms": 19553
+    },
+    {
+      "agent_id": "aba604d",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:03:19.590Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:04:03.797Z",
+      "duration_ms": 44207
+    },
+    {
+      "agent_id": "a10cc8f",
+      "agent_type": "frontend-designer",
+      "started_at": "2026-02-16T14:03:31.829Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:03:59.547Z",
+      "duration_ms": 27718
+    },
+    {
+      "agent_id": "a239e50",
+      "agent_type": "frontend-designer",
+      "started_at": "2026-02-16T14:03:59.708Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:04:36.462Z",
+      "duration_ms": 36754
+    },
+    {
+      "agent_id": "a2e935f",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:04:04.033Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:04:17.949Z",
+      "duration_ms": 13916
+    },
+    {
+      "agent_id": "a46c0d6",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T14:04:15.446Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:04:40.374Z",
+      "duration_ms": 24928
+    },
+    {
+      "agent_id": "a8cba36",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:04:18.109Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-02-16T14:04:30.115Z",
+      "duration_ms": 12006
+    },
+    {
+      "agent_id": "aaa1e85",
+      "agent_type": "uiux-designer",
+      "started_at": "2026-02-16T14:04:30.274Z",
+      "parent_mode": "none",
+      "status": "running"
+    },
+    {
+      "agent_id": "a072faa",
+      "agent_type": "frontend-designer",
+      "started_at": "2026-02-16T14:04:36.614Z",
+      "parent_mode": "none",
+      "status": "running"
+    },
+    {
+      "agent_id": "a4bf9a4",
+      "agent_type": "research-agent",
+      "started_at": "2026-02-16T14:04:40.527Z",
+      "parent_mode": "none",
+      "status": "running"
+    }
+  ],
+  "total_spawned": 30,
+  "total_completed": 26,
+  "total_failed": 0,
+  "last_updated": "2026-02-16T14:12:50.943Z"
+}

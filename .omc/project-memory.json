@@ -1,0 +1,269 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1771248063934,
+  "projectRoot": "/Users/kimsaeam/claudecode/cc-playground/memo-memo",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "react",
+        "version": "19.2.0",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.2.0",
+        "category": "frontend"
+      },
+      {
+        "name": "vite",
+        "version": "7.3.1",
+        "category": "build"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "vite",
+      "build": "tsc -b && vite build",
+      "lint": "eslint .",
+      "preview": "vite preview"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "public",
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 2,
+      "lastAccessed": 1771248063917,
+      "keyFiles": [
+        "index.html",
+        "vite.svg"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 1,
+      "lastAccessed": 1771248063918,
+      "keyFiles": [
+        "vite.svg"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 3,
+      "lastAccessed": 1771248063921,
+      "keyFiles": [
+        "App.tsx",
+        "index.css",
+        "main.tsx"
+      ]
+    },
+    "dist/assets": {
+      "path": "dist/assets",
+      "purpose": "Static assets",
+      "fileCount": 2,
+      "lastAccessed": 1771248063921,
+      "keyFiles": [
+        "index-BGoKAPNY.js",
+        "index-DeGC51kP.css"
+      ]
+    },
+    "src/assets": {
+      "path": "src/assets",
+      "purpose": "Static assets",
+      "fileCount": 1,
+      "lastAccessed": 1771248063922,
+      "keyFiles": [
+        "react.svg"
+      ]
+    },
+    "src/components": {
+      "path": "src/components",
+      "purpose": "UI components",
+      "fileCount": 5,
+      "lastAccessed": 1771248063922,
+      "keyFiles": [
+        "ErrorBoundary.tsx",
+        "FAB.tsx",
+        "QuadrantZone.tsx"
+      ]
+    },
+    "src/types": {
+      "path": "src/types",
+      "purpose": "Type definitions",
+      "fileCount": 1,
+      "lastAccessed": 1771248063923,
+      "keyFiles": [
+        "task.ts"
+      ]
+    },
+    "src/utils": {
+      "path": "src/utils",
+      "purpose": "Utility functions",
+      "fileCount": 1,
+      "lastAccessed": 1771248063923,
+      "keyFiles": [
+        "sampleData.ts"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/index.css",
+      "accessCount": 9,
+      "lastAccessed": 1771251034968,
+      "type": "file"
+    },
+    {
+      "path": "src/components/QuadrantZone.tsx",
+      "accessCount": 7,
+      "lastAccessed": 1771250459697,
+      "type": "file"
+    },
+    {
+      "path": "src/App.tsx",
+      "accessCount": 7,
+      "lastAccessed": 1771251033007,
+      "type": "file"
+    },
+    {
+      "path": "tailwind.config.js",
+      "accessCount": 7,
+      "lastAccessed": 1771251047133,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 5,
+      "lastAccessed": 1771250212512,
+      "type": "directory"
+    },
+    {
+      "path": "src/store/taskStore.ts",
+      "accessCount": 4,
+      "lastAccessed": 1771248461714,
+      "type": "file"
+    },
+    {
+      "path": "src/components/QuickAddInput.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1771250055287,
+      "type": "file"
+    },
+    {
+      "path": "readability-analysis-report.md",
+      "accessCount": 4,
+      "lastAccessed": 1771250387164,
+      "type": "file"
+    },
+    {
+      "path": "DESIGN_SYSTEM_V2.md",
+      "accessCount": 4,
+      "lastAccessed": 1771250408872,
+      "type": "file"
+    },
+    {
+      "path": "src/components/TaskCard.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1771250469149,
+      "type": "file"
+    },
+    {
+      "path": "index.html",
+      "accessCount": 4,
+      "lastAccessed": 1771251032715,
+      "type": "file"
+    },
+    {
+      "path": "src/components/FAB.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1771249574721,
+      "type": "file"
+    },
+    {
+      "path": "src/components/ThemeToggle.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1771251056873,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 2,
+      "lastAccessed": 1771250073595,
+      "type": "file"
+    },
+    {
+      "path": "DESIGN_IMPROVEMENTS.md",
+      "accessCount": 2,
+      "lastAccessed": 1771250386753,
+      "type": "file"
+    },
+    {
+      "path": "DESIGN_SYSTEM_V2.1_DARKMODE_FIX.md",
+      "accessCount": 2,
+      "lastAccessed": 1771250514972,
+      "type": "file"
+    },
+    {
+      "path": "postcss.config.js",
+      "accessCount": 1,
+      "lastAccessed": 1771248150151,
+      "type": "file"
+    },
+    {
+      "path": "src/components/ErrorBoundary.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1771248396721,
+      "type": "file"
+    },
+    {
+      "path": "src/main.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1771248442065,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
